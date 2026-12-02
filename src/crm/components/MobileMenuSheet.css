@@ -1,0 +1,469 @@
+/* Mobile Bottom Sheet Menu - Buk Remittance CRM Theme */
+
+/* Lock body scroll */
+body.crm-mobile-menu-open {
+  overflow: hidden !important;
+  touch-action: none;
+}
+
+/* Overlay Backdrop */
+.crm-mobile-menu-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  z-index: 9999;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  animation: crmMenuBackdropFadeIn 0.24s ease-out forwards;
+}
+
+/* Hide on desktop screens */
+@media (min-width: 769px) {
+  .crm-mobile-menu-overlay {
+    display: none !important;
+  }
+}
+
+/* Bottom Sheet Container */
+.crm-mobile-menu-sheet {
+  width: 100%;
+  max-width: 540px;
+  max-height: 86vh;
+  min-height: 380px;
+  background: #ffffff;
+  border-radius: 26px 26px 0 0;
+  box-shadow: 0 -12px 48px rgba(0, 0, 0, 0.22);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+  animation: crmMenuSlideUp 0.32s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  will-change: transform;
+}
+
+/* Top Centered Drag Handle Pill */
+.crm-menu-drag-pill {
+  width: 42px;
+  height: 4.5px;
+  background: #cbd5e1;
+  border-radius: 999px;
+  margin: 12px auto 8px;
+  flex-shrink: 0;
+  opacity: 0.95;
+}
+
+/* Header: Avatar, User Details, Close Button */
+.crm-menu-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 18px 12px;
+  flex-shrink: 0;
+}
+
+.crm-menu-user-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Avatar with CRM Brand Blue Gradient */
+.crm-menu-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+  color: #ffffff;
+  font-size: 15.5px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: -0.02em;
+  flex-shrink: 0;
+  box-shadow: 0 3px 10px rgba(37, 99, 235, 0.3);
+}
+
+.crm-menu-user-meta {
+  display: flex;
+  flex-direction: column;
+}
+
+.crm-menu-user-name {
+  font-size: 16.5px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+}
+
+.crm-menu-user-role {
+  font-size: 13px;
+  font-weight: 500;
+  color: #64748b;
+  margin-top: 1px;
+}
+
+.crm-menu-close-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #f1f5f9;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #475569;
+  transition: all 0.15s ease;
+  padding: 0;
+  flex-shrink: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.crm-menu-close-btn:hover {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.crm-menu-close-btn:active {
+  transform: scale(0.92);
+  background: #cbd5e1;
+}
+
+/* Search Bar */
+.crm-menu-search-wrap {
+  padding: 0 18px 12px;
+  flex-shrink: 0;
+}
+
+.crm-menu-search-box {
+  display: flex;
+  align-items: center;
+  background: #f1f5f9;
+  border-radius: 14px;
+  padding: 0 14px;
+  height: 44px;
+  gap: 10px;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.crm-menu-search-box:focus-within {
+  background: #ffffff;
+  border-color: #3b82f6;
+  box-shadow: 0 3px 12px rgba(37, 99, 235, 0.08);
+}
+
+.crm-menu-search-icon {
+  color: #64748b;
+  flex-shrink: 0;
+}
+
+.crm-menu-search-input {
+  border: none;
+  background: transparent;
+  outline: none;
+  width: 100%;
+  font-size: 14.5px;
+  color: #0f172a;
+  font-weight: 500;
+}
+
+.crm-menu-search-input::placeholder {
+  color: #94a3b8;
+}
+
+.crm-menu-search-clear {
+  border: none;
+  background: #e2e8f0;
+  color: #64748b;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+/* Scrollable Content Area */
+.crm-menu-scrollable {
+  flex: 1;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 2px 18px 16px;
+  overscroll-behavior: contain;
+}
+
+/* Category Sections */
+.crm-menu-category-section {
+  margin-bottom: 12px;
+}
+
+.crm-menu-category-head {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 4px 6px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.crm-menu-category-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Category Icon: CRM Brand Blue */
+.crm-menu-category-icon {
+  color: #2563eb;
+  flex-shrink: 0;
+}
+
+.crm-menu-category-title {
+  font-size: 11.5px;
+  font-weight: 750;
+  letter-spacing: 0.08em;
+  color: #64748b;
+  text-transform: uppercase;
+}
+
+/* Category Chevron: CRM Brand Blue */
+.crm-menu-category-chevron {
+  color: #2563eb;
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.crm-menu-category-chevron.open {
+  transform: rotate(0deg);
+}
+
+.crm-menu-category-chevron:not(.open) {
+  transform: rotate(-90deg);
+}
+
+/* 4-Column App Grid */
+.crm-menu-app-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px 6px;
+  padding: 6px 0 10px;
+}
+
+/* App Card Item */
+.crm-menu-app-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  background: transparent;
+  border: none;
+  padding: 2px 0;
+  cursor: pointer;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.15s ease;
+}
+
+.crm-menu-app-card:active {
+  transform: scale(0.93);
+}
+
+/* Squircle Icon Container */
+.crm-menu-app-icon-wrap {
+  width: 58px;
+  height: 58px;
+  border-radius: 18px;
+  background: #f8fafc;
+  border: 1px solid rgba(226, 232, 240, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #334155;
+  transition: all 0.18s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+.crm-menu-app-card:hover .crm-menu-app-icon-wrap {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+  color: #0f172a;
+}
+
+/* Active State: CRM Brand Blue Gradient Squircle */
+.crm-menu-app-card.active .crm-menu-app-icon-wrap {
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  color: #ffffff;
+  border: none;
+  box-shadow: 0 8px 18px -4px rgba(37, 99, 235, 0.42);
+}
+
+/* Label text below squircle */
+.crm-menu-app-label {
+  margin-top: 7px;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.22;
+  color: #334155;
+  text-align: center;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  max-width: 72px;
+  word-break: break-word;
+  transition: color 0.15s ease;
+}
+
+/* Active Label: CRM Brand Blue */
+.crm-menu-app-card.active .crm-menu-app-label {
+  color: #2563eb;
+  font-weight: 700;
+}
+
+/* Empty Search State */
+.crm-menu-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 36px 16px;
+  text-align: center;
+}
+
+.crm-menu-empty-icon {
+  color: #94a3b8;
+  margin-bottom: 10px;
+}
+
+.crm-menu-empty-state p {
+  font-size: 14px;
+  color: #64748b;
+  margin: 0 0 12px;
+}
+
+.crm-menu-reset-search-btn {
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  color: #0f172a;
+  border-radius: 10px;
+  padding: 6px 14px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Bottom Pinned Footer Actions: 2 balanced action buttons */
+.crm-menu-footer {
+  flex-shrink: 0;
+  padding: 12px 18px calc(14px + env(safe-area-inset-bottom, 0px));
+  background: #ffffff;
+  border-top: 1px solid #f1f5f9;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.crm-menu-footer-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 14px;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  color: #334155;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+  white-space: nowrap;
+}
+
+.crm-menu-footer-btn:hover {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+  color: #0f172a;
+}
+
+.crm-menu-footer-btn:active {
+  transform: scale(0.97);
+  background: #f1f5f9;
+}
+
+/* Sign out button: Soft Red Border & Text */
+.crm-menu-footer-btn.crm-menu-signout-btn {
+  border-color: #fecaca;
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.crm-menu-footer-btn.crm-menu-signout-btn:hover {
+  background: #fee2e2;
+  border-color: #fca5a5;
+  color: #b91c1c;
+}
+
+.crm-menu-footer-btn.crm-menu-signout-btn:active {
+  background: #fecaca;
+}
+
+/* Animations */
+@keyframes crmMenuBackdropFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes crmMenuSlideUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+/* Small screen tweaks (e.g. iPhone SE, 320px - 360px) */
+@media (max-width: 360px) {
+  .crm-menu-app-icon-wrap {
+    width: 50px;
+    height: 50px;
+    border-radius: 15px;
+  }
+
+  .crm-menu-app-label {
+    font-size: 10px;
+    max-width: 62px;
+  }
+
+  .crm-menu-footer {
+    gap: 8px;
+    padding: 10px 14px calc(14px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .crm-menu-footer-btn {
+    font-size: 12.5px;
+    padding: 0 10px;
+    height: 40px;
+  }
+}

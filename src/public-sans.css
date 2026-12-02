@@ -1,0 +1,45 @@
+html body,html body h1,html body h2,html body h3,html body h4,html body p,html body a,html body button,html body input,html body textarea,html body select,html body label,html body span,html body li,html body b,html body small{font-family:'Public Sans',sans-serif!important}
+html body svg{vertical-align:middle;flex-shrink:0}
+html body .crm-auth-layout{grid-template-columns:46% 54%;min-height:100dvh}
+html body .crm-auth-panel{padding:22px 5vw 16px;min-height:100dvh;display:flex;flex-direction:column}
+html body .crm-auth-body{max-width:470px;width:100%;padding:20px 0;margin:auto}
+@media(min-width:901px){html body.crm-auth-open:not(.buk-workspace-open),html:has(body.crm-auth-open:not(.buk-workspace-open)){overflow:hidden!important;height:100dvh!important}html body .crm-auth-layout{height:100dvh!important;max-height:100dvh!important;overflow:hidden!important}html body .crm-auth-story{height:100%!important;max-height:100dvh!important;overflow:hidden!important;position:relative!important;top:auto!important}html body .crm-auth-panel{height:100%!important;max-height:100dvh!important;overflow-y:auto!important;overscroll-behavior:contain!important}}
+html body .crm-auth-header{font-size:12px;min-height:24px;gap:20px}
+html body .crm-auth-footer{font-size:11px;padding-top:10px;min-height:25px}
+html body .crm-preview-note{font-size:11px;line-height:1.4;margin-bottom:20px;display:flex;align-items:center;gap:6px}
+html body .crm-form-heading{margin-bottom:22px}
+html body .crm-form-heading .buk-glass-icon{width:43px;height:43px;margin-bottom:14px;border-radius:13px}
+html body .crm-form-heading h2{font-size:29px!important;line-height:1.22!important;letter-spacing:-.04em!important;margin:8px 0 9px!important}
+html body .crm-form-heading p{font-size:13px!important;line-height:1.65!important;margin:0}
+html body .crm-form-heading>span:not(.buk-glass-icon){font-size:9px}
+html body .crm-field{gap:7px;margin-bottom:15px}
+html body .crm-field>label,html body .crm-field-row label,html body .crm-field>span,html body .crm-account-types legend{font-size:12px}
+html body .crm-field input,html body .crm-select-trigger{height:44px;min-height:44px;font-size:14px!important;padding:10px 13px}
+html body .crm-primary{min-height:44px;font-size:14px;padding:10px 16px;line-height:1.4}
+html body .crm-form-options{font-size:12px;margin:4px 0 20px}
+html body .crm-form-switch{font-size:12px;margin-top:18px}
+html body .crm-password-hint{font-size:11px;margin:-5px 0 13px}
+html body .crm-consent{font-size:11px;line-height:1.65;margin:15px 0 18px}
+html body .crm-error{font-size:11px}
+html body .crm-alert{font-size:12px;margin:10px 0 14px}
+html body .crm-preview-link{font-size:11px;margin-top:12px}
+html body .crm-email-identity{font-size:13px;margin-bottom:22px}
+html body .crm-email-identity a{font-size:11px}
+html body .crm-otp input{height:55px;font-size:25px}
+html body .crm-account-types{margin-bottom:17px;gap:12px}
+html body .crm-account-types label{padding:12px;gap:4px}
+html body .crm-account-types b{font-size:13px}
+html body .crm-account-types span:not(.buk-glass-icon){font-size:10px}
+html body .crm-account-types .buk-glass-icon{width:30px;height:30px;margin-bottom:2px}
+html body .crm-country-note{font-size:10px;line-height:1.6;margin-bottom:15px}
+html body .crm-select-option{font-size:13px}
+html body .crm-entity b{font-size:14px}
+html body .crm-entity span{font-size:12px}
+html body .crm-story-copy h1{font-size:clamp(30px,3.2vw,48px)!important}
+html body .crm-story-copy p{font-size:14px!important;line-height:1.8}
+html body .crm-story-bottom{font-size:11px}
+html body .crm-auth-layout .crm-story-logo img{max-width:185px}
+html body .crm-password-wrap input{padding-right:45px}
+@media(min-width:901px) and (max-height:800px){html body .crm-auth-panel{padding:16px 5vw 12px}html body .crm-auth-body{padding:12px 0}html body .crm-preview-note{margin-bottom:12px;font-size:10px}html body .crm-form-heading{margin-bottom:17px}html body .crm-form-heading .buk-glass-icon{width:35px;height:35px;margin-bottom:9px}html body .crm-form-heading h2{font-size:27px!important;margin:6px 0 8px!important}html body .crm-form-heading p{font-size:12px!important;line-height:1.55!important}html body .crm-field{margin-bottom:12px;gap:6px}html body .crm-field input,html body .crm-select-trigger{height:41px;min-height:41px}html body .crm-consent{margin:12px 0 15px}html body .crm-password-hint{margin:-3px 0 10px;font-size:10px}html body .crm-form-switch{margin-top:14px}html body .crm-auth-footer{font-size:10px;padding-top:7px}html body .crm-account-types label{padding:10px}html body .crm-account-types{margin-bottom:13px}html body .crm-account-types .buk-glass-icon{display:none}html body .crm-country-note{font-size:9px;margin-bottom:12px}html body .crm-auth-story{padding:28px 35px}html body .crm-story-copy{margin-top:30px}html body .crm-illustration{transform:scale(.87);transform-origin:center;margin-top:0;margin-bottom:0}}
+@media(max-width:900px){html body .crm-auth-layout{display:block}html body .crm-auth-panel{min-height:calc(100dvh - 190px);padding:22px 8vw}html body .crm-auth-body{padding:25px 0}html body .crm-auth-story{height:auto;min-height:0;padding:23px 8vw 26px}html body .crm-story-copy{margin-top:20px}html body .crm-story-copy h1{font-size:29px!important}html body .crm-story-copy p{display:none}html body .crm-story-bottom{display:none}}
+@media(max-width:600px){html body .crm-auth-panel{padding:20px 24px}html body .crm-auth-story{padding:22px 24px}html body .crm-form-heading h2{font-size:27px!important}html body .crm-auth-header{font-size:11px}html body .crm-auth-footer{font-size:10px}html body .crm-field input,html body .crm-select-trigger{font-size:16px!important}html body .crm-consent{font-size:11px}html body .crm-form-options{font-size:11px}html body .crm-preview-note{font-size:10px}html body .crm-field-row{gap:12px}}

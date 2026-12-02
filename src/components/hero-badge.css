@@ -1,0 +1,7 @@
+/* Scoped conversion badge: match the existing blue identity. */
+.gateway-card-header{gap:10px}
+.gateway-live-pill.conversion-badge{flex-shrink:0;white-space:nowrap;gap:6px;padding:5px 8px;border-radius:7px;border:1px solid #dbe7fb;background:linear-gradient(135deg,#f5f9ff,#eaf2ff);color:#235bc4;font-family:inherit;font-size:9px;font-weight:700;line-height:1;letter-spacing:.025em;box-shadow:0 1px 2px rgba(31,76,145,.04)}
+.conversion-badge-arrow{display:inline-flex;align-items:center;justify-content:center;width:17px;height:17px;border-radius:50%;background:#fff;color:#2c6be4;border:1px solid #dce7fa}
+.conversion-badge-arrow svg{display:block;width:11px;height:11px}
+
+.process-step-number{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:18px;height:18px;border-radius:50%;background:#eff5ff;border:1px solid #dbe7fb;color:#2c6be4;font-size:8px;font-weight:700;line-height:1}
